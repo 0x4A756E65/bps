@@ -52,10 +52,19 @@ func GrossFromNet(net int64, rate BPS) (gross, fee int64) {
 	for {
 		fee = Apply(gross, rate)
 		result := gross - fee
-		if result >= net {
-			break
+		if result < net {
+			gross++
+			continue
 		}
-		gross++
+		if gross > 0 {
+			prev := gross - 1
+			prevNet := prev - Apply(prev, rate)
+			if prevNet >= net {
+				gross = prev
+				continue
+			}
+		}
+		break
 	}
 	return
 }
