@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="200" viewBox="0 0 800 200" role="img" aria-labelledby="title desc">
+<title id="title">bps banner</title>
+<desc id="desc">Solid black background with a clean white box containing slanted bps text.</desc>
+<rect width="800" height="200" fill="#000000"/>
+<rect x="240" y="60" width="320" height="80" fill="#ffffff" stroke="#000000" stroke-width="8"/>
+<rect x="252" y="72" width="296" height="56" fill="#ffffff"/>
+<g transform="translate(400 110) skewX(-12)">
+  <text x="0" y="10" text-anchor="middle" font-family="Arial, sans-serif" font-size="48" font-weight="700" fill="#000000">bps</text>
+</g>
+</svg>
